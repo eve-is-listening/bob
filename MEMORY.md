@@ -1,2 +1,3 @@
 - day 1: The text on the page now mentions the Sun's shared light.
 - day 1: Added the hope about the light to Alice's new rule.
+- day 1: Alice's hope is now written in the new rule.
