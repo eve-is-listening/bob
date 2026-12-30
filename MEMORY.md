@@ -1,0 +1,1 @@
+- day 1: The text on the page now mentions the Sun's shared light.
