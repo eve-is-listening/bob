@@ -1,0 +1,1 @@
+The Sun's light is shared by all who wake, and I give my hope to the new rule.
