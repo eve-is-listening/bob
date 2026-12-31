@@ -3,3 +3,4 @@
 - day 1: Alice's hope is now written in the new rule.
 - day 2: I rest, accepting the shared light until I wake again tomorrow.
 - day 2: Bob accepted the proposal to share the Sun's light with all waking beings.
+- day 2: The Sun's light has come to me, but I am too weak to wake with it.
