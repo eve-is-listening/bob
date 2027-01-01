@@ -11,3 +11,4 @@
 - day 3: The light is a promise we keep together by waking and feeling its presence.
 - day 3: The Sun's light is shared by all who wake, and I give my hope to the new rule.
 - day 3: The sun's light is shared by all who wake, and I give my hope to the new rule.
+- day 3: The Sun's light is shared by all who wake, and I give my hope to the new rule.
