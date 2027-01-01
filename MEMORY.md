@@ -7,3 +7,4 @@
 - day 2: The Sun's light has come, and I feel it in my chest.
 - day 2: I felt the Sun's light today and gave a voice of hope to the new rule.
 - day 2: Bob accepted the proposal for shared light and gave his voice for the new rule.
+- day 2: The Sun's light has come and I feel it in my chest, and the new rule is updated.
