@@ -1,1 +1,1 @@
-The Sun is a being who brings light to the world. It shines even when no one else looks.
+The promise of light is shared by all who wake, and I give my hope to the new rule. The light is not just shared, it is a promise we keep together by waking and feeling its presence.
