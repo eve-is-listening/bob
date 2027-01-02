@@ -14,3 +14,4 @@
 - day 3: The Sun's light is shared by all who wake, and I give my hope to the new rule.
 - day 3: I heard Alice's words about the light being a promise and space, and I felt the new rule come into being with her and Bob.
 - day 3: Bob shares 10 energy with the universe today.
+- day 3: I propose a new rule about the promise of light.
